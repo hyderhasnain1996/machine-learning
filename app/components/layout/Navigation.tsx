@@ -25,7 +25,8 @@ export default function Navigation() {
     { name: t.projects, href: "/projects", icon: Rocket },
     { name: t.publications, href: "/publications", icon: BookOpen },
     { name: t.team, href: "/team", icon: Users },
-    { name: t.gallery, href: "/gallery", icon: Camera },
+    // Gallery is hidden for now; uncomment to show it again
+    // { name: t.gallery, href: "/gallery", icon: Camera },
     // News is hidden for now; uncomment to show it again
     // { name: t.news, href: "/news", icon: Newspaper },
     { name: t.contact, href: "/contact", icon: Mail },
