@@ -336,15 +336,28 @@ export default function Projects() {
                         </div>
                       </div>
 
-                      <button
-                        type="button"
-                        onClick={() => setPreviewIndex(index)}
-                        className={`w-full bg-gradient-to-r ${dashboard.gradient} text-white px-6 py-3.5 rounded-xl font-semibold hover:shadow-2xl transition-all duration-300 group/btn flex items-center justify-center gap-2 mt-6`}
-                      >
-                        <Play className="h-4 w-4 fill-white" />
-                        <span>{tp.dashboardView}</span>
-                        <span className="text-white/80 text-sm tabular-nums">· {formatDuration(dashboard.duration)}</span>
-                      </button>
+                      <div className="flex flex-col sm:flex-row gap-3 mt-6">
+                        <button
+                          type="button"
+                          onClick={() => setPreviewIndex(index)}
+                          className={`flex-1 bg-gradient-to-r ${dashboard.gradient} text-white px-6 py-3.5 rounded-xl font-semibold hover:shadow-2xl transition-all duration-300 group/btn flex items-center justify-center gap-2`}
+                        >
+                          <Play className="h-4 w-4 fill-white" />
+                          <span>{tp.dashboardView}</span>
+                          <span className="text-white/80 text-sm tabular-nums">· {formatDuration(dashboard.duration)}</span>
+                        </button>
+                        {dashboard.demoUrl && (
+                          <a
+                            href={dashboard.demoUrl}
+                            target="_blank"
+                            rel="noopener noreferrer"
+                            className="flex-1 border-2 border-emerald-600 dark:border-emerald-400 text-emerald-700 dark:text-emerald-300 px-6 py-3 rounded-xl font-semibold hover:bg-emerald-50 dark:hover:bg-emerald-900/30 transition-all duration-300 flex items-center justify-center gap-2"
+                          >
+                            <ExternalLink className="h-4 w-4" />
+                            <span>{tp.dashboardDemo}</span>
+                          </a>
+                        )}
+                      </div>
                     </div>
                   </div>
                 </motion.div>

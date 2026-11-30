@@ -109,6 +109,17 @@ export const translations = {
     },
     projectDashboards: [
       {
+        tagline: 'Evidence-grounded monitoring and inspection planning',
+        description: 'Monitors farm conditions, identifies the areas that need attention and helps plan inspections. The AI shows its evidence, while the operator approves every action, so devices are never changed automatically.',
+        field: 'Smart Agriculture',
+        tag: 'Farm Monitoring',
+        highlights: [
+          'Real-time cultivation zone and sensor monitoring',
+          'AI evidence review with operator approval',
+          'Guided recovery workflow and record export',
+        ],
+      },
+      {
         tagline: 'One platform, three scales: multi-resolution solar panel segmentation',
         description: "Discover, identify and measure photovoltaic systems in satellite, aerial and UAV imagery. An agentic MAPVNet router picks the specialist model trained for each image's scale, so every panel pixel is marked accurately whatever the source.",
         field: 'Solar Energy',
@@ -185,17 +196,6 @@ export const translations = {
           'Simulated training in Webots R2025a',
         ],
       },
-      {
-        tagline: 'Evidence-grounded monitoring and inspection planning',
-        description: 'Monitors farm conditions, identifies the areas that need attention and helps plan inspections. The AI shows its evidence, while the operator approves every action, so devices are never changed automatically.',
-        field: 'Smart Agriculture',
-        tag: 'Farm Monitoring',
-        highlights: [
-          'Real-time cultivation zone and sensor monitoring',
-          'AI evidence review with operator approval',
-          'Guided recovery workflow and record export',
-        ],
-      },
     ],
     projects: {
       heroTitle: 'Our Research Projects',
@@ -229,6 +229,7 @@ export const translations = {
       dashboardsDesc: 'Built by our researchers and made to explore. Watch each project come to life in a short video walkthrough.',
       dashboardHighlights: 'Highlights',
       dashboardView: 'Watch video',
+      dashboardDemo: 'Live demo',
       dashboardClose: 'Close',
     },
     projectDetail: {
@@ -827,6 +828,17 @@ export const translations = {
     },
     projectDashboards: [
       {
+        tagline: '근거 기반 농장 모니터링과 점검 계획',
+        description: '농장 상태를 모니터링하고, 살펴봐야 할 구역을 찾아 점검 계획을 돕습니다. AI는 근거를 보여주고 모든 조치는 운영자가 승인하므로, 장치가 자동으로 바뀌지 않습니다.',
+        field: '스마트 농업',
+        tag: '농장 모니터링',
+        highlights: [
+          '재배 구역 및 센서 실시간 모니터링',
+          '운영자 승인 기반 AI 근거 검토',
+          '단계별 회복 워크플로와 기록 내보내기',
+        ],
+      },
+      {
         tagline: '하나의 플랫폼, 세 가지 스케일: 다중 해상도 태양광 패널 분할',
         description: '위성, 항공, UAV 영상에서 태양광 설비를 찾고 식별하고 측정합니다. 에이전트 기반 MAPVNet 라우터가 각 영상의 스케일에 맞게 학습된 전문 모델을 선택하여, 어떤 영상이든 패널 픽셀을 정확하게 표시합니다.',
         field: '태양광 에너지',
@@ -903,17 +915,6 @@ export const translations = {
           'Webots R2025a 시뮬레이션 학습',
         ],
       },
-      {
-        tagline: '근거 기반 농장 모니터링과 점검 계획',
-        description: '농장 상태를 모니터링하고, 살펴봐야 할 구역을 찾아 점검 계획을 돕습니다. AI는 근거를 보여주고 모든 조치는 운영자가 승인하므로, 장치가 자동으로 바뀌지 않습니다.',
-        field: '스마트 농업',
-        tag: '농장 모니터링',
-        highlights: [
-          '재배 구역 및 센서 실시간 모니터링',
-          '운영자 승인 기반 AI 근거 검토',
-          '단계별 회복 워크플로와 기록 내보내기',
-        ],
-      },
     ],
     projects: {
       heroTitle: '연구 프로젝트',
@@ -947,6 +948,7 @@ export const translations = {
       dashboardsDesc: '연구원들이 직접 만든 프로젝트입니다. 짧은 소개 영상으로 각 프로젝트가 실제로 작동하는 모습을 확인해 보세요.',
       dashboardHighlights: '주요 기능',
       dashboardView: '영상 보기',
+      dashboardDemo: '라이브 데모',
       dashboardClose: '닫기',
     },
     projectDetail: {

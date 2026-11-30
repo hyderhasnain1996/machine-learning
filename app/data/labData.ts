@@ -486,6 +486,7 @@ export interface ProjectDashboard {
   tag: string
   image: string
   video: string
+  demoUrl?: string
   duration: number
   gradient: string
   icon: string
@@ -495,6 +496,26 @@ export interface ProjectDashboard {
 
 // Lab projects with video walkthroughs (from the Student Project Atlas)
 export const projectDashboards: ProjectDashboard[] = [
+  {
+    id: "smart-farm",
+    title: "Smart Farm",
+    tagline: "Evidence-grounded monitoring and inspection planning",
+    description: "Monitors farm conditions, identifies the areas that need attention and helps plan inspections. The AI shows its evidence, while the operator approves every action, so devices are never changed automatically.",
+    field: "Smart Agriculture",
+    tag: "Farm Monitoring",
+    image: "/dashboards/smart-farm.jpg",
+    video: "/project-videos/smart-farm.mp4",
+    demoUrl: "https://namuori00.github.io/smartfarm-adaptive-rag/",
+    duration: 117,
+    gradient: "from-green-600 via-emerald-500 to-teal-600",
+    icon: "Sprout",
+    highlights: [
+      "Real-time cultivation zone and sensor monitoring",
+      "AI evidence review with operator approval",
+      "Guided recovery workflow and record export"
+    ],
+    technologies: ["Adaptive RAG", "IoT Sensors", "Decision Support", "Evidence Grounding"]
+  },
   {
     id: "pv-scope",
     title: "PV-Scope",
@@ -627,25 +648,6 @@ export const projectDashboards: ProjectDashboard[] = [
       "Simulated training in Webots R2025a"
     ],
     technologies: ["Reinforcement Learning", "Webots", "Robot Navigation", "Obstacle Avoidance"]
-  },
-  {
-    id: "smart-farm",
-    title: "Smart Farm",
-    tagline: "Evidence-grounded monitoring and inspection planning",
-    description: "Monitors farm conditions, identifies the areas that need attention and helps plan inspections. The AI shows its evidence, while the operator approves every action, so devices are never changed automatically.",
-    field: "Smart Agriculture",
-    tag: "Farm Monitoring",
-    image: "/dashboards/smart-farm.jpg",
-    video: "/project-videos/smart-farm.mp4",
-    duration: 117,
-    gradient: "from-green-600 via-emerald-500 to-teal-600",
-    icon: "Sprout",
-    highlights: [
-      "Real-time cultivation zone and sensor monitoring",
-      "AI evidence review with operator approval",
-      "Guided recovery workflow and record export"
-    ],
-    technologies: ["Adaptive RAG", "IoT Sensors", "Decision Support", "Evidence Grounding"]
   }
 ]
 
